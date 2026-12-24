@@ -14,7 +14,7 @@
 ### 🇮🇩 Ringkasan
 
 MayList adalah aplikasi to-do harian dan perencana tugas tim. Ada checklist harian dengan progres,
-tugas berisi sub-tugas, tenggat dan kolaborator, pengulangan harian/mingguan/bulanan, pengingat
+tugas berisi sub-tugas, tenggat dan kolaborator, pengulangan harian/mingguan/bulanan/tahunan, pengingat
 notifikasi, dan 23 bahasa. Semua data tersimpan offline di perangkat.
 
 <p align="center"><img src="assets/promo.gif" width="800" alt="MayList promo" /></p>
@@ -37,7 +37,7 @@ on them. Everything is stored on the device, so it works without an account or a
 - **Daily to-do** — week strip, today's progress ring and quick check-off.
 - **Tasks with subtasks** — priority, deadline, "days left" and a progress ring per task.
 - **Collaborators** — assign people to a task and manage the team list.
-- **Repeats** — none, daily, weekly or monthly.
+- **Repeats** — daily to-dos can repeat daily, weekly, monthly or yearly.
 - **Reminders** — scheduled local notifications that survive a reboot.
 - **Completed view** — finished to-dos and tasks together.
 - **Settings** — notifications, haptic feedback, four date formats and 23 languages.
